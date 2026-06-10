@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ankit9412/ankit9412/main/banner.png" width="100%">
+</p>
+
 # Hi 👋, I'm Ankit Kumar
 
 🚀 Full Stack Developer
