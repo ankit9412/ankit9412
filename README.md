@@ -2,38 +2,80 @@
   <img src="https://raw.githubusercontent.com/ankit9412/ankit9412/main/banner.png" width="100%">
 </p>
 
-# Hi 👋, I'm Ankit Kumar
+## 🚀 About Me
 
-🚀 Full Stack Developer
+Hi, I'm Ankit Kumar 👋
 
-🤖 AI & Automation Enthusiast
+💻 Full Stack Developer passionate about building scalable web applications, AI-powered products, and developer tools.
 
-💻 Python | React | Node.js | Next.js | MongoDB
+🤖 Experienced in AI, Machine Learning, and LLM-based applications, with hands-on experience developing Agentic AI systems, Resume Review Platforms, and intelligent chatbots.
 
-🌱 Currently learning AI Agents & System Design
+⚡ Skilled in Python, JavaScript, MERN Stack, REST APIs, MongoDB, and modern web technologies.
 
-## 🔥 Current Projects
+🌱 Currently exploring AI Agents, System Design, Cloud Computing, and scalable software architecture.
 
-- AI Resume Analyzer
-- Live Coding Interview Platform
-- RAG Chatbot
-- Automation Tools
+🎯 My goal is to build impactful software products that combine AI intelligence with exceptional user experiences.
 
-## 🌐 Connect With Me
+---
 
-- Portfolio: [https://ankitkumar9412.netlify.app/]
-- GitHub: https://github.com/ankit9412
-- LinkedIn: [https://www.linkedin.com/in/ankit-kumar-5367a6249/]
+## ⚙️ Tech Stack
 
-## 🛠 Tech Stack
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb)
+🐍 Python • JavaScript • C++ • C • HTML • CSS
 
-## 📊 GitHub Stats
+### Frontend Development
 
-![Ankit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ankit9412&show_icons=true)
+⚛️ React.js • Next.js • Redux • Tailwind CSS • Bootstrap
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ankit9412&layout=compact)
+### Backend Development
+
+🚀 Node.js • Express.js • Flask • REST APIs • WebSocket
+
+### Databases
+
+🗄️ MongoDB • MySQL
+
+### AI & Machine Learning
+
+🤖 TensorFlow • YOLO • OpenCV • NumPy • Pandas • LLMs
+
+### Tools & Platforms
+
+🔧 Git • GitHub • Postman • Hoppscotch • VS Code • CI/CD
+
+---
+
+## 🚀 Featured Projects
+
+🤖 Agentic AI Chatbot
+
+* Autonomous AI reasoning and multi-step task execution
+* MERN Stack + LLM Integration
+* Context-aware conversations and memory persistence
+
+📄 AI Resume Reviewer
+
+* Resume analysis and ATS score generation
+* NLP and LLM-powered feedback system
+* React dashboard with detailed reports
+
+💬 Real-Time Chat Application
+
+* WebSocket-based messaging system
+* Live notifications and chat rooms
+* Node.js backend with real-time communication
+
+---
+
+## 🏆 Achievements
+
+🥇 Pre-Finalist – Gen AI Exchange Hackathon 2025
+
+🚀 Finalist – Yophoria Innovation Challenge 2025
+
+🎓 B.Tech (ECE), IIIT Tiruchirappalli
+
+💡 Machine Learning Intern at Relearn Camp
+
+📈 Built PCB Defect Detection System with 95%+ Accuracy
